@@ -36,15 +36,7 @@ module.exports = {
                             },
                         },
                     },
-                    {
-                        loader: 'sass-loader',
-                        options: {
-                            sassOptions: {
-                                // Bootstrap 5.3 的 SCSS 仍使用這些舊版 Sass 語法。
-                                silenceDeprecations: ['import', 'global-builtin', 'color-functions', 'if-function'],
-                            },
-                        },
-                    },
+                    'sass-loader',
                 ],
             },
             {
